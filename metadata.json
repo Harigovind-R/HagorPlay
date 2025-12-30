@@ -1,0 +1,5 @@
+{
+  "name": "HagorPlay",
+  "description": "A modern, cyan-themed web video player with advanced subtitle support, aspect ratio adjustment, and volume controls.",
+  "requestFramePermissions": []
+}
